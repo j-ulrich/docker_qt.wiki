@@ -2,6 +2,7 @@ This table shows which Ubuntu version provides which Qt version:
 
 | Ubuntu            | Qt     |
 |-------------------|--------|
+| [Hirsute] (21.04) | 5.15.2 |
 | [Groovy] (20.10)  | 5.14.2 |
 | [Focal] (20.04)   | 5.12.8 |
 | [Bionic] (18.04)  | 5.9.5  |
@@ -12,6 +13,7 @@ This table shows which Ubuntu version provides which Qt version:
 | [Trusty] (14.04)  | 5.2.1  |
 
 
+[Hirsute]: https://github.com/j-ulrich/docker_qt/tree/hirsute
 [Groovy]: https://github.com/j-ulrich/docker_qt/tree/groovy
 [Focal]: https://github.com/j-ulrich/docker_qt/tree/focal
 [Bionic]: https://github.com/j-ulrich/docker_qt/tree/bionic
