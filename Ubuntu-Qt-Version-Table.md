@@ -2,6 +2,7 @@ This table shows which Ubuntu version provides which Qt version:
 
 | Ubuntu            | Qt     |
 |-------------------|--------|
+| [Noble] (24.04)   | 6.4.2  |
 | [Jammy] (22.04)   | 6.2.4  |
 | [Hirsute] (21.04) | 5.15.2 |
 | [Groovy] (20.10)  | 5.14.2 |
