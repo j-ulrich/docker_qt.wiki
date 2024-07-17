@@ -15,6 +15,7 @@ This table shows which Ubuntu version provides which Qt version:
 | [Trusty] (14.04)  | 5.2.1  |
 
 
+[Noble]: https://github.com/j-ulrich/docker_qt/tree/Noble
 [Jammy]: https://github.com/j-ulrich/docker_qt/tree/jammy
 [Hirsute]: https://github.com/j-ulrich/docker_qt/tree/hirsute
 [Groovy]: https://github.com/j-ulrich/docker_qt/tree/groovy
