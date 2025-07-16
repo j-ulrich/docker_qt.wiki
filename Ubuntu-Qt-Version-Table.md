@@ -2,8 +2,8 @@ This table shows which Ubuntu version provides which Qt version:
 
 | Ubuntu            | Qt     |
 |-------------------|--------|
-| Plucky (25.04)    | 6.8.3  |
-| Oracular (24.10)  | 6.6.2  |
+| [Plucky] (25.04)    | 6.8.3  |
+| [Oracular] (24.10)  | 6.6.2  |
 | [Noble] (24.04)   | 6.4.2  |
 | Mantic (23.10)    | 6.4.2  |
 | [Jammy] (22.04)   | 6.2.4  |
@@ -18,6 +18,8 @@ This table shows which Ubuntu version provides which Qt version:
 | [Trusty] (14.04)  | 5.2.1  |
 
 
+[Plucky]: https://github.com/j-ulrich/docker_qt/tree/Plucky
+[Oracular]: https://github.com/j-ulrich/docker_qt/tree/Oracular
 [Noble]: https://github.com/j-ulrich/docker_qt/tree/Noble
 [Jammy]: https://github.com/j-ulrich/docker_qt/tree/jammy
 [Hirsute]: https://github.com/j-ulrich/docker_qt/tree/hirsute
