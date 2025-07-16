@@ -2,6 +2,7 @@ This table shows which Ubuntu version provides which Qt version:
 
 | Ubuntu            | Qt     |
 |-------------------|--------|
+| Plucky (25.04)    | 6.8.3  |
 | Oracular (24.10)  | 6.6.2  |
 | [Noble] (24.04)   | 6.4.2  |
 | Mantic (23.10)    | 6.4.2  |
